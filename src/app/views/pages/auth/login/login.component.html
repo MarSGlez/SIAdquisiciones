@@ -10,9 +10,23 @@
           </div>-->
             <div class="auth-form-wrapper px-4 py-5">
               <a routerLink="." class="nobleui-logo d-block mb-2"><span></span></a>
-              <h6 class="fw-bold mb-4 text-center" style="color: #96134b; font-size: 1.2rem;">
-                Iniciar sesión
-              </h6>
+
+<!-- Encabezado institucional -->
+<div class="brand-block text-center mb-3">
+  <img src="/images/oficialia_mayor.png" alt="Oficialía Mayor" class="brand-logo">
+  <div class="brand-area">Dirección General de Recursos Materiales</div>
+</div>
+
+<!-- Título del sistema (más elegante) -->
+<div class="system-wrap text-center mb-3">
+  <div class="system-title">
+    Sistema de Adquisiciones y Contratación de Servicios
+  </div>
+</div>
+
+<h6 class="login-title text-center">
+  Iniciar sesión
+</h6>
               <form  #f="ngForm" (ngSubmit)="onLoggedin(f)"  class="forms-sample">
                 <div class="mb-3">
                   <label for="exampleInputEmail1" class="form-label">Usuario: </label>
